@@ -7,4 +7,4 @@
 :align: left
 ```
 \
-Je suis étudiant(e) en bachelor en **[géoscience]** à l'**UNIL**, avec un intérêt particulier pour **[science de l'environnement]**.
+Je suis étudiant(e) en bachelor en **géoscience** à l'**UNIL**, avec un intérêt particulier pour **science de l'environnement**.
