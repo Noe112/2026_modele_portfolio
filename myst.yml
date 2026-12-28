@@ -12,7 +12,7 @@ project:
     - file: content/portfolio.md
     - file: content/rapport_final.md
     - file: content/mon_projet.ipynb
-    - file: content/README.md
+    - file: README.md
 site:
   template: book-theme
   options:
