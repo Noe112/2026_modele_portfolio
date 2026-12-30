@@ -1,9 +1,6 @@
 [rapport_final.md](https://github.com/user-attachments/files/37006138/rapport_final.md)
 # Rapport final
 
-Fichier à modifier pour y ajouter votre rapport final.
-# Rapport final
-
 ## 1.1 Contexte et objectifs
 La qualité et la fréquence des transports publics constituent un élément important en matière de mobilité de la population, ainsi qu’un indicateur du développement d’une région ou d’un pays. Dans ce cas, l’analyse est réalisée à une échelle relativement locale, en se concentrant sur le district de Lugano : le Luganese.
 
@@ -47,4 +44,4 @@ En ce qui concerne les incertitudes des données, la population est représenté
 Dans l’ensemble, les résultats de l’analyse descriptive montrent une relation positive entre la densité de population et la qualité du service de transports publics. Toutefois, les performances limitées du modèle indiquent que la densité de population, à elle seule, ne suffit pas à expliquer toutes les différences en matière d’accessibilité. Le déséquilibre dans la distribution des classes et l’absence d’autres variables explicatives constituent des limites importantes de l’analyse.
 
 ## Données et métadonnées
-Le dossier est accessible via le lien ... et contient lui-même 4 dossiers : dans `01_Donnees_brutes` se trouvent les données de la Confédération qui ont été téléchargées pour mener à bien le projet, `02_Donnees_traitees` contient quant à lui les géopackages temporaires issus du traitement des données sur QGIS ; dans `03_Projet_QGIS`, on trouve le projet QGIS, soit en format géopackage soit .qgz, ainsi que la chaîne de prétraitement effectuée en amont et celle du Modeler Designer. Enfin, les résultats de la modélisation se trouvent dans le dossier `04_export`. En dehors de ces dossiers se trouvent le notebook maître, le rapport final et le fichier README.
+Le dossier est accessible via le lien https://unils-my.sharepoint.com/:u:/r/personal/noe_decarlo_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fnoe%5Fdecarlo%5Funil%5Fch%2FDocuments%2FAccessibilite%5FLuganese%2Ezip&parent=%2Fpersonal%2Fnoe%5Fdecarlo%5Funil%5Fch%2FDocuments&share=cQphHQIOaS%5FYS7DB3IT8b3udEgUDcu8NtzEGG1phM3mSCNwpaA et contient lui-même 4 dossiers : dans `01_Donnees_brutes` se trouvent les données de la Confédération qui ont été téléchargées pour mener à bien le projet, `02_Donnees_traitees` contient quant à lui les géopackages temporaires issus du traitement des données sur QGIS ; dans `03_Projet_QGIS`, on trouve le projet QGIS, soit en format géopackage soit .qgz, ainsi que la chaîne de prétraitement effectuée en amont et celle du Modeler Designer. Enfin, les résultats de la modélisation se trouvent dans le dossier `04_export`. En dehors de ces dossiers se trouvent le notebook maître, le rapport final et le fichier README.
