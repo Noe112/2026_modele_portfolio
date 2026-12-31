@@ -27,7 +27,9 @@ Trois sources principales de données ont été utilisées :
 - `03_Projet_QGIS/` : projet QGIS et modèle de prétraitement.
 - `04_Exports/` : résultats exportés de l’analyse.
 - `mon_projet.ipynb` : notebook Python contenant l’analyse exploratoire, la modélisation et les résultats.
-
+- `rapport_final.md` : rapport final du projet
+- `README_projet.ipynb` : README
+  
 ## 4. Instructions d’exécution
 
 ### Prérequis
