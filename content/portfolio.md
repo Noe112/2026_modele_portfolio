@@ -21,6 +21,7 @@ Le portfolio n'a pas été réalisé conformément aux instructions et aux codes
 
 ## 2. Trois de ces cinq, avec leur preuve
 
+| Compétence | La preuve (quoi, quand, sous quelle forme) | Ce que j'ai décidé (un choix, et pourquoi) | Écrit, audio, images, etc. (où la retrouver, ou perdue) |
 |---|---|---|---|
 | Traitement et gestion des géodonnées | Prétraitement des données géographiques du district de Lugano dans QGIS 4.2, notamment découpage des couches, calcul des surfaces et jointure spatiale. Projet réalisé dans le cadre de Géoinformatique II, en 2026. | On a choisi de limiter l'analyse au district de Lugano afin de travailler sur une zone d'étude cohérente et de rendre les données comparables. | Projet QGIS et modèle de prétraitement dans `03_Projet_QGIS/`. |
 | Programmation et traitement des données avec Python | Réalisation d'une analyse exploratoire et d'un modèle de classification avec Python, GeoPandas, Pandas et Scikit-learn. | On a choisi un arbre de décision pour étudier la relation entre la densité de population et les classes de qualité des transports publics. | Notebook `mon_projet.ipynb` |
