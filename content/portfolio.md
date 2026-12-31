@@ -9,7 +9,6 @@ Le portfolio n'a pas été réalisé conformément aux instructions et aux codes
 
 ## 1. Cinq compétences que je reconnais avoir travaillées
 
-*Références officielles à compléter à partir de l'arbre des connaissances.*
 
 1. Traitement et gestion des géodonnées.
 2. Analyse spatiale et utilisation des outils SIG.
